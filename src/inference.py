@@ -2,7 +2,7 @@ import torch
 from config import PROMPT, MAX_TOKENS
 
 
-def generate_caption(image, model, processor):
+def generate_caption(image, model, processor) -> str:
     messages = [
         {
             "role": "user",
@@ -24,7 +24,7 @@ def generate_caption(image, model, processor):
     with torch.no_grad():
         output_ids = model.generate(**inputs, max_new_tokens=MAX_TOKENS)
 
-    output_ids = output_ids[:, inputs.input_ids.shape[1] :]
+    output_ids = output_ids[:, inputs.input_ids.shape[1]:]
 
     caption = processor.batch_decode(
         output_ids,

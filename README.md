@@ -1,7 +1,7 @@
 # AI Image-to-Prompt
 
 - This application, developed in Python, uses artificial intelligence to generate captions for images using the vision language model: [Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct).
-- It automatically generates captions for images stored in the **data/input** repository. The generated captions are saved in the **data/output** repository.
+- It automatically generates captions for images stored in the "**data/input**" repository. The generated captions are saved in the "**data/output**" repository.
 
 ## Configurations
 
@@ -67,11 +67,11 @@
 
 ## Demonstration
 
-![Demo image](./data/input/demo.jpeg)
-
-- **Caption**: On a serene beach at either sunrise or sunset, a young woman with long, dark hair sits cross-legged in the sand, smiling warmly as she interacts with a golden Labrador Retriever. The dog, wearing a colorful patterned harness and attached to a red leash, sits attentively and raises its front paw to gently touch the woman’s outstretched hand, suggesting a moment of affectionate play or training. The woman, dressed in a plaid shirt and dark pants, wears a white watch and appears to be offering a small treat or toy from her other hand.
+- **Image** (demo.jpeg):
+  ![Demo image](./data/input/demo.jpeg)
+- **Caption** (demo.txt): On a serene beach at either sunrise or sunset, a young woman with long, dark hair sits cross-legged in the sand, smiling warmly as she interacts with a golden Labrador Retriever. The dog, wearing a colorful patterned harness and attached to a red leash, sits attentively and raises its front paw to gently touch the woman’s outstretched hand, suggesting a moment of affectionate play or training. The woman, dressed in a plaid shirt and dark pants, wears a white watch and appears to be offering a small treat or toy from her other hand.
 
 ## Observations
 
-- You can use a smaller version of the model if your GPU is unable to load it. Simply access the configuration **config.py** and set the **MODEL_ID** variable to **Qwen3-VL-2B-Instruct**. See more details about this model in: [https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct). You can also test other Hugging Face models.
+- You can use a smaller version of the model if your GPU is unable to load it. Simply access the "**config.py**" file in root directory and set the "**MODEL_ID**" variable to "**Qwen3-VL-2B-Instruct**", which requires less VRAM. See more details about this model in: [https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct). This model is compatible with NVIDIA GeForce GTX 1650, which has 4GB of VRAM. You can also test other Hugging Face models!
 - You can increase the caption length by changing the value of the **MAX_TOKENS** variable in the **config.py** file. Keep in mind that increasing the value will require more memory from your GPU.

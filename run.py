@@ -1,6 +1,6 @@
+from src.hf import hf_login, load_model
 from src.loader import load_images
 from src.preprocess import preprocess_image
-from src.hf import hf_login, load_model
 from src.inference import generate_caption, trim_incomplete_sentence
 from src.postprocess import save_caption
 
