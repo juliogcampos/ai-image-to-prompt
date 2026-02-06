@@ -73,5 +73,5 @@
 
 ## Observations
 
-- You can use a smaller version of the model if your GPU is unable to load it. Simply access the "**config.py**" file in root directory and set the "**MODEL_ID**" variable to "**Qwen3-VL-2B-Instruct**", which requires less VRAM. See more details about this model in: [https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct). This model is compatible with NVIDIA GeForce GTX 1650, which has 4GB of VRAM. You can also test other Hugging Face models!
+- You can use a smaller version of the model if your GPU is unable to load it. Simply access the "**config.py**" file in root directory and set the "**MODEL_ID**" variable to "**Qwen/Qwen3-VL-2B-Instruct**", which requires less VRAM. See more details about this model in: [https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct). This model is compatible with NVIDIA GeForce GTX 1650, which has 4GB of VRAM. You can also test other Hugging Face models!
 - You can increase the caption length by changing the value of the **MAX_TOKENS** variable in the **config.py** file. Keep in mind that increasing the value will require more memory from your GPU.

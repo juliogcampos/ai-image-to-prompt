@@ -14,7 +14,7 @@ PROMPT = "Describe this image in detail, in a single paragraph."
 
 VALID_EXTENSIONS = (".jpg", ".jpeg", ".png", ".webp", ".bmp")
 
-MODEL_ID = "Qwen/Qwen3-VL-8B-Instruct"  # or "Qwen3-VL-2B-Instruct" for small GPUs
+MODEL_ID = "Qwen/Qwen3-VL-8B-Instruct"  # or "Qwen/Qwen3-VL-2B-Instruct" for small GPUs
 
 MAX_TOKENS = 128
 # short caption: 64
